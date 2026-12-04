@@ -1,23 +1,33 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simulador i12</title>
+    <title>Simulador i12 - Resultado</title>
     <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css">
 </head>
-
 <body class="bg-black text-white">
-
     <div class="container text-center mt-5">
-        <h2 class="text-success mb-3">¡Felicidades!</h2>
-        <p class="fs-5">Has completado el juego con éxito. Tu proyecto salió adelante y lograste cumplir con los
-            objetivos planteados.</p>
+        <h1 id="titulo" class="mb-3">Resultado del proyecto</h1>
+        <p id="mensaje" class="fs-5"></p>
+
+        <div class="card bg-dark text-white mt-4 mx-auto" style="max-width: 500px;">
+            <div class="card-body">
+                <h3 class="mb-4">Estadísticas finales</h3>
+                <p id="nombre"></p>
+                <p id="dificultad"></p>
+                <hr>
+                <p id="dinero"></p>
+                <p id="tiempo"></p>
+            </div>
+        </div>
+
+        <p id="motivo" class="text-warning mt-4"></p>
+        <button class="btn btn-primary mt-3" onclick="location.href='../index.html'">Volver a jugar</button>
         <p class="text-info mt-4">¡Gracias por jugar!</p>
     </div>
 
+    <script src="../js/pantallaFinal.js" type="module"></script>
     <script src="/node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
 </body>
-
 </html>

@@ -1,4 +1,3 @@
- export function dir (ruta){
-    window.location.href=ruta;
- }
- 
+export function dir(ruta) {
+    window.location.href = ruta;
+}

@@ -1,4 +1,3 @@
-export function seleccionaraleatoriamente(){
-   let num=Math.floor(Math.random()*3)+1
-    return num;
+export function seleccionaraleatoriamente() {
+    return Math.floor(Math.random() * 3) + 1;
 }
