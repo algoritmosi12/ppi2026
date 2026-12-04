@@ -60,7 +60,15 @@ btn.addEventListener("click", () => {
         cambioDinero = leerNumero("presupuestoB");
     } else if (opcionC.checked) {
         cambioTiempo = leerNumero("semanaC");
-        cambioDinero = leerNumero("presupuestoC");
+        randomNum=Math.floor(Math.random() * 3) + 1;
+            if (cambioTiempo == 1) {
+                cambioTiempo = -4;
+                cambioDinero = -3000;
+            }
+            else {
+                cambioTiempo= -2;
+                cambioDinero= -1000;
+            }
     }
 
     datos.tiempo = datos.tiempo + cambioTiempo;
