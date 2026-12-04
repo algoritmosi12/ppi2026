@@ -1,8 +1,6 @@
-import { seleccionaraleatoriamente } from "./aleatorio.js"
-import { dir } from "./rutas.js";
+import { seleccionaraleatoriamente } from "./aleatorio.js";
 
 export function reloj(tiempo) {
-
     let seg = 30;
     tiempo.textContent = seg;
 
@@ -17,37 +15,33 @@ export function reloj(tiempo) {
         if (seg <= 0) {
             clearInterval(Timer);
             tiempo.textContent = "00";
-                if (!opcionA.checked && !opcionB.checked && !opcionC.checked) {
-                    switch (seleccionaraleatoriamente()) {
-                        case (1):
-                            opcionA.checked = true;
-                            break;
-                        case (2):
-                            opcionB.checked = true;
-                            break;
-                        case (3):
-                            opcionC.checked = true;
-                            break;
-                    }
+
+            if (!opcionA.checked && !opcionB.checked && !opcionC.checked) {
+                switch (seleccionaraleatoriamente()) {
+                    case 1:
+                        opcionA.checked = true;
+                        break;
+                    case 2:
+                        opcionB.checked = true;
+                        break;
+                    case 3:
+                        opcionC.checked = true;
+                        break;
                 }
-                dir(btn.value);
-
-                return;
-            };
-
-            if (seg < 10) {
-                tiempo.textContent = "0" + seg;
-            } else {
-                tiempo.textContent = seg;
             }
 
-        }, 1000);
+            btn.click();
+            return;
+        }
 
-        btn.addEventListener("click", () => {
-            clearInterval(Timer);
-            dir(btn.value);
-        });
-    return seg;
+        if (seg < 10) {
+            tiempo.textContent = "0" + seg;
+        } else {
+            tiempo.textContent = seg;
+        }
+    }, 1000);
+
+    btn.addEventListener("click", () => {
+        clearInterval(Timer);
+    });
 }
-
-
